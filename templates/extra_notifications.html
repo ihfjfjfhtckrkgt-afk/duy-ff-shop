@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="card"><h1>Thông báo</h1>{% for n in rows %}<p>{{ n.body }} <small>{{ n.created_at }}</small></p>{% else %}<p>Chưa có thông báo.</p>{% endfor %}</section>{% endblock %}

@@ -1,0 +1,1 @@
+{% extends 'base.html' %}{% block content %}<section class="card"><h1>Hộp thư khách hàng</h1>{% for u in users %}<p><a href="{{ url_for('extra.support_reply',uid=u.id) }}">{{ u.username }} (#{{ u.id }})</a></p>{% else %}<p>Chưa có tin nhắn.</p>{% endfor %}</section>{% endblock %}
